@@ -28,10 +28,10 @@ Completed a **3-month VAPT internship at CyArt** working on hands-on lab-based v
 
 **[Project-Hellhound](https://github.com/Project-Hellhound)** is an open source offensive security collective founded by [`@l4zz3rj0d`](https://github.com/l4zz3rj0d), housing work across four domains:
 
-- 🔴 Offensive Security
-- 🔍 Recon & OSINT
-- 🤖 AI & Automation
-- 🔧 Hardware & Engineering
+-  Offensive Security
+-  Recon & OSINT
+-  AI & Automation
+-  Hardware & Engineering
 
 > We build What We Think
 
