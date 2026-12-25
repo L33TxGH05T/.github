@@ -1,9 +1,9 @@
-<a href="https://l33txgh05t.github.io/"><img src="./summit.svg" width="100%" alt="Harikrishnan S · L33TxGH05T · Web security, Python and CTFs"></a>
+<a href="https://l33txgh05t.github.io/"><img src="https://github.com/L33TxGH05T/.github/raw/main/Profile/summit.svg" width="100%" alt="Harikrishnan S · L33TxGH05T · Web security, Python and CTFs"></a>
 
 <p align="center">
-  <a href="https://l33txgh05t.github.io/"><img src="./portfolio.svg" width="32%" alt="Portfolio"></a>
-  <a href="https://tryhackme.com/p/L33TxGHOST"><img src="./practice.svg" width="32%" alt="TryHackMe"></a>
-  <a href="https://l33txgh05t.github.io/#contact"><img src="./contact.svg" width="32%" alt="Contact me"></a>
+  <a href="https://l33txgh05t.github.io/"><img src="https://github.com/L33TxGH05T/.github/raw/main/Profile/portfolio.svg" width="32%" alt="Portfolio"></a>
+  <a href="https://tryhackme.com/p/L33TxGHOST"><img src="https://github.com/L33TxGH05T/.github/raw/main/Profile/practice.svg" width="32%" alt="TryHackMe"></a>
+  <a href="https://l33txgh05t.github.io/#contact"><img src="https://github.com/L33TxGH05T/.github/raw/main/Profile/contact.svg" width="32%" alt="Contact me"></a>
 </p>
 
 I’m **Harikrishnan S**, a cybersecurity student and co-founder of [Project Hellhound](https://github.com/projecthellhound). I use Python to study how browsers handle user input, especially when the page a browser builds differs from the HTML the server sent.
@@ -27,7 +27,7 @@ I tested web applications and networks in CyArt’s lab and documented my findin
 
 <br>
 
-<img src="./ghost-signal.svg" width="100%" alt="Ghost Signal · A 30-second logic puzzle">
+<img src="https://github.com/L33TxGH05T/.github/raw/main/Profile/ghost-signal.svg" width="100%" alt="Ghost Signal · A 30-second logic puzzle">
 
 One of three mountain stations sent a signal. **Only one statement is true.** Open the station you think sent it.
 
